@@ -1,0 +1,5 @@
+# Requirements for live project.
+gunicorn
+whitenoise
+dj-database-url
+psycopg[binary]
