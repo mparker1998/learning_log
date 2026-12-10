@@ -39,7 +39,7 @@ def new_topic(request):
         if form.is_valid():
             new_topic = form.save(commit=False)
             new_topic.owner = request.user
-            form.save()
+            new_topic.save()
             return redirect('learning_logs:topics')
 
     # Display a blank or invalid form.
